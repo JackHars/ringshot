@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment variables (contains secrets)
+.env
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# PID files
+*.pid
+.ringshot.pid
+.ringshot_device_key.json
+
+# IDE
+.idea/
+.vscode/
+.ringbot_device_key.json

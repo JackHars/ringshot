@@ -1,0 +1,7 @@
+livekit-agents>=1.0.0
+livekit-plugins-deepgram>=1.0.0
+livekit-plugins-elevenlabs>=1.0.0
+livekit-plugins-groq>=1.0.0
+livekit-api>=1.0.0
+websockets>=12.0
+twilio>=9.0.0
